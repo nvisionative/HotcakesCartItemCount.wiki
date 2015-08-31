@@ -2,8 +2,8 @@ This is a DNN theme / skin object for use with [Hotcakes Commerce](http://hotcak
 
 ## PROJECT DEPENDENCIES
 
-[DNN - 07.04.01](http://dotnetnuke.codeplex.com/releases/view/615317)
-[Hotcakes Commerce - 01.08.07](https://hotcakescommerce.com/Download)
+* [DNN - 07.04.01](http://dotnetnuke.codeplex.com/releases/view/615317)
+* [Hotcakes Commerce - 01.08.07](https://hotcakescommerce.com/Download)
 
 ## USAGE
 
