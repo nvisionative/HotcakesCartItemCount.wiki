@@ -4,6 +4,7 @@ PROJECT DEPENDICIES
 
 DNN	Hotcakes Commerce
 7.4.1.280	01.08.07
+
 USAGE
 
 STYLING
@@ -27,8 +28,8 @@ Copy HotcakesCartItemCount.dll from this project (/bin folder) to ~/bin within D
 REGISTERING WITHIN DNN THEME/SKIN
 
 Be sure to register the theme/skin object at the top of desired ASCX theme files:
-<%@ Register TagPrefix="hcc" TagName="CartItemCount" Src="~/DesktopModules/HotcakesCartItemCount/HotcakesCartItemCount.ascx" %>
+`<%@ Register TagPrefix="hcc" TagName="CartItemCount" Src="~/DesktopModules/HotcakesCartItemCount/HotcakesCartItemCount.ascx" %>`
  
 
 Utilize the following code within the desired ASCX theme/skin files:
-<hcc:CartItemCount id="hccCartItemCount" runat="server" />
+`<hcc:CartItemCount id="hccCartItemCount" runat="server" />`
