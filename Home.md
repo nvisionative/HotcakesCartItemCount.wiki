@@ -5,32 +5,40 @@ This is a DNN theme / skin object for use with [Hotcakes Commerce](http://hotcak
 * [DNN - 07.04.01](http://dotnetnuke.codeplex.com/releases/view/615317)
 * [Hotcakes Commerce - 01.08.07](https://hotcakescommerce.com/Download)
 
-## USAGE
+## Usage
+#### Styling
+Styling can be added to **HotcakesCartItemCount.ascx** utilizing CssClass or inline styling.
+<br />
+<br />
 
-### STYLING
+#### MS Build Support
+We have added support for MS Build to this project.  When building the project in **Debug** mode, all appropriate files are automatically copied to a DNN instance setup at **/../../../Website**.  When building the project in **Release** mode, the project automatically creates a Private Assembly package for installation via DNN's Host > Extensions.  The package is located within the **~/Install/Modules** directory of the local development DNN instance.  Should you want to just download the latest installation package, you can get it from the **Releases** page for this project.
+<br />
+<br />
 
-Styling can be added to HotcakesCartItemCount.ascx utilizing CssClass or inline styling.
+#### Manual Installation
+Only one folder needs to be manually created and two files copied over to the DNN instance file/folder structure.
+<br />
+<br />
+##### Create folder
+1. Within DNN instance, create a folder named **HotcakesCartItemCount** within **~/DesktopModules**.
+<br />
+<br />
 
-### MANUAL INSTALLATION
+##### Copy two files over
+1. Copy **HotcakesCartItemCount.ascx** from this project to the new folder just created above within DNN.
+<br />
+<br />
+2. Copy **HotcakesCartItemCount.dll** from this project (**/bin** folder) to **~/bin** within DNN.
+<br /><br />
 
-We hope to add a build script to the project soon to auto-generate a Private Assembly package for easy installation within DNN. Until then, only one folder needs to be manually created and two files copied over to the DNN instance file/folder structure. 
-
-### Create folder
-
-Within DNN instance, create a folder named HotcakesCartItemCount within ~/DesktopModules. 
-
-### Copy two files over
-
-Copy HotcakesCartItemCount.ascx from this project to the new folder just created above within DNN. 
-
-Copy HotcakesCartItemCount.dll from this project (/bin folder) to ~/bin within DNN. 
-
-### REGISTERING WITHIN DNN THEME/SKIN
-
-Be sure to register the theme/skin object at the top of desired ASCX theme files:
-
-`<%@ Register TagPrefix="hcc" TagName="CartItemCount" Src="~/DesktopModules/HotcakesCartItemCount/HotcakesCartItemCount.ascx" %>`
- 
-Utilize the following code within the desired ASCX theme/skin files:
-
-`<hcc:CartItemCount id="hccCartItemCount" runat="server" />`
+#### Registering within DNN theme/skin
++ Be sure to register the theme/skin object at the top of desired ASCX theme files:
+```html
+<%@ Register TagPrefix="hcc" TagName="CartItemCount" Src="~/DesktopModules/HotcakesCartItemCount/HotcakesCartItemCount.ascx" %>
+```
+<br />
++ Utilize the following code within the desired ASCX theme/skin files:
+```html
+<hcc:CartItemCount id="hccCartItemCount" runat="server" />
+``` 
